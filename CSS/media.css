@@ -1,0 +1,183 @@
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  /* NAVBAR START */
+  #navbar div.navbar-collapse ul.bottom {
+    border-top: 1px solid #40464c !important;
+  }
+
+  #navbar button.btn-outline-success {
+    width: 100%;
+  }
+  /* NAVBAR END */
+
+  /* ============================================= */
+
+  /* HOME START */
+
+  #home .content {
+    --position: -22.5px;
+    left: var(--position);
+    bottom: var(--position);
+    padding: 1.4063rem !important;
+  }
+
+  #home .buttons .btn {
+    width: fit-content !important;
+    padding: 0.9375rem 1.875rem !important;
+  }
+
+  /* HOME END */
+
+  /* ======================================= */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  /* HOME START */
+  #home .buttons .btn {
+    padding: 1rem 1.875rem !important;
+  }
+
+  #home .content {
+    --position: -24px;
+    left: var(--position);
+    bottom: var(--position);
+    padding: 1.5rem !important;
+  }
+
+  #home .image-holder {
+    border-color: var(--lime-yellow) !important;
+    width: 80% !important;
+  }
+  /* HOME END */
+
+  /* ============================== */
+
+  /* OURGAME START */
+
+  .section-header p.text-lime::after {
+    right: 62%;
+  }
+
+  .section-header p.text-lime::before {
+    left: 62%;
+  }
+
+  .section-header h2 {
+    font-size: 2.125rem !important;
+  }
+
+  /* OURGAME START */
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  /* NAVBAR START */
+  #navbar div.navbar-collapse ul.bottom {
+    border-top: none !important;
+  }
+
+  #navbar button.btn-outline-success {
+    width: auto;
+  }
+  /* NAVBAR END */
+
+  /* ======================================= */
+
+  /* HOME START */
+
+  #home .image-holder {
+    width: 90% !important;
+    height: 80%;
+  }
+
+  #home h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 75px;
+  }
+
+  #home h1 ~ p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+  }
+
+  #home .buttons .btn {
+    width: fit-content !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+
+  #home .content {
+    --position: -6px;
+    left: var(--position);
+    bottom: var(--position);
+    padding: 1.5rem !important;
+  }
+  /* HOME END */
+
+  /* ========================================== */
+
+  /* OURGAME START */
+
+  .section-header p.text-lime::after {
+    right: 58%;
+  }
+
+  .section-header p.text-lime::before {
+    left: 58%;
+  }
+
+  .section-header h2 {
+    font-size: 3rem !important;
+  }
+
+  /* OURGAME END */
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  /* HOME START */
+
+  #home .image-holder {
+    width: 90% !important;
+    height: 95%;
+  }
+
+  #home .content {
+    --position: -13px;
+    left: var(--position);
+    bottom: var(--position);
+    padding: 1.5rem !important;
+  }
+  /* HOME END */
+
+  /* ========================================== */
+
+  /* OURGAME START */
+
+  .section-header p.text-lime::after {
+    right: 57%;
+  }
+
+  .section-header p.text-lime::before {
+    left: 57%;
+  }
+
+  /* OURGAME END */
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+  /* OURGAME START */
+  .section-header p.text-lime::after {
+    right: 56%;
+  }
+
+  .section-header p.text-lime::before {
+    left: 56%;
+  }
+
+  /* OURGAME END */
+}
